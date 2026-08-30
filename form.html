@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Pegawai</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header>
+        Aplikasi Manajemen Pegawai
+    </header>
+
+    <div class="container">
+        <aside>
+
+            <ul class="menu">
+                <li> <a href="dashboard.html">Dashboard</a></li>
+                <li> <a href="tabel.html" class="aktif">Data Pegawai</a></li>
+                <li> <a href="tabel.html">Data jabatan</a></li>
+                <li> <a href="login.html">Keluar</a></li>
+            </ul>
+        </aside>
+        <section class="main">
+            <div class="form-card">
+                <h2 class="judul" id="judulForm">Tambah Pegawai</h2>
+                <form id="form Pegawai">
+                   <input type="hidden" name="id" id="id">
+
+                   <div class="form-group">
+                    <label for="foto">Foto</label>
+                    <div class="input"><input type="file" name="foto" id="foto" accept="image/*"></div>
+                   </div>
+
+                   <div class="form-group">
+                    <label for="nama">Nama</label>
+                    <div class="input"><input type="text" name="nama" id="nama"></div>
+                   </div>
+
+                   <div class="form-group">
+                    <label for="jk">Jenis Kelamin</label>
+                    <div class="input-radio-group"> 
+                        <label class="radio-label" for="jk-l"><input type="radio" id="jk-l" name="jk" value="L">Laki-laki</label>
+                        <label class="radio-label" for="jk-p"><input type="radio" id="jk-p" name="jk" value="P">Perempuan</label>                  
+                    </div>
+                   </div>
+
+                   <div class="form-group">
+                      <label for="tanggal">Tanggal Lahir</label>
+                      <div class="input"><input type="date" name="tanggal" id="tanggal"> </div>
+                   </div>
+
+                   <div class="form-group">
+                        <label for="jabatan">jabatan</label>
+                        <div class="input">
+                            <select name="jabatan" id="jabatan">
+                                <option value="Direktur">Direktur</option>
+                                <option value="Manager">Manager</option>
+                                <option value="Supervisor">Supervisor</option>
+                                <option value="Staff">Staff</option>
+                                <option value="Admin">Admin</option>
+                                <option value="Marketing">Marketing</option>
+                                <option value="Sekertaris">Sekertaris</option>
+                            </select>
+                        </div>
+                   </div>
+
+                   <div class="form-group">
+                    <label for="keterangan">Keterangan</label>
+                    <div class="input"><input type="text" name="keterangan" id="keterangan" value="-"></div>
+                   </div>
+
+                   <div class="form-group tombol-group">
+                    <label></label>
+                    <div class="input">
+                        <input type="submit" value="Simpan" class="tombol simpan">
+                        <a href="tabel.html" class="tombol reset">Batal</a>
+                    </div>
+                   </div>
+                </form>
+            </div>
+        </section>
+
+    </div>
+    
+</body>
+</html>
